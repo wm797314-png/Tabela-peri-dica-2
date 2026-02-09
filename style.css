@@ -1,0 +1,77 @@
+body {
+background: #020617;
+color: #fff;
+font-family: Arial, sans-serif;
+padding: 20px;
+}
+h1 { text-align: center; }
+#busca {
+display: block;
+margin: 10px auto 20px;
+padding: 8px;
+width: 100%;
+max-width: 250px;
+box-sizing: border-box;
+}
+.tabela {
+display: grid;
+grid-template-columns: repeat(18, 60px);
+gap: 6px;
+overflow-x: auto; /* Permite rolar horizontalmente no celular */
+padding-bottom: 20px; /* Espaço para a barra de rolagem */
+justify-content: start; /* Alinha ao início para não cortar conteúdo ao rolar */
+margin: 0 auto; /* Centraliza o container se a tela for grande */
+max-width: 100%;
+}
+.elemento {
+background: #2a3c58;
+border-radius: 8px;
+padding: 4px;
+cursor: pointer;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+box-sizing: border-box;
+overflow: hidden;
+}
+.elemento:hover { background: #38bdf8; color: #000; }
+.numero { font-size: 10px; text-align: left; font-weight: bold; align-self: flex-start; }
+.simbolo { font-size: 18px; font-weight: bold; align-self: center; margin: 2px 0; }
+.nome { font-size: 9px; align-self: center; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; width: 100%; }
+.nao-metal { background: #81c784; color: #000; }
+.gas-nobre { background: #b39ddb; color: #000; }
+.metal-alcalino { background: #e57373; color: #000; }
+.metal-alcalino-terroso { background: #ffb74d; color: #000; }
+.metal-transicao { background: #64b5f6; color: #000; }
+.lantanideo { background: #f06292; color: #000; }
+.actinideo { background: #ba68c8; color: #000; }
+.modal {
+display: none;
+position: fixed;
+inset: 0;
+background: rgba(29, 27, 27, 0.7);
+justify-content: center;
+align-items: center;
+}
+.modal-content {
+background: #7b7e8b;
+padding: 20px;
+border-radius: 10px;
+width: 90%; /* Ocupa 90% da tela em celulares */
+max-width: 350px; /* Trava em 350px em desktops */
+color: #333;
+text-align: center;
+box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+.fechar { float: right; cursor: pointer; color: rgb(24, 18, 56); }
+
+#m_nome, #m_simbolo, #m_numero, #m_massa, #m_grupo, #m_config {
+  display: block; margin: 8px 0; font-size: 16px; font-weight: bold;
+}
+
+/* Ajustes específicos para telas pequenas */
+@media (min-width: 1200px) {
+  .tabela {
+    justify-content: center; /* Centraliza a tabela apenas em telas grandes onde cabe tudo */
+  }
+}

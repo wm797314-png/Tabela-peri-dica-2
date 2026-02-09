@@ -1,0 +1,39 @@
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tabela Periódica Interativa</title>
+<link rel="stylesheet" href="style.css" />
+<style>
+  /* Estilos movidos do inline para CSS para melhor organização */
+  #btn-mute {
+    position: absolute; top: 20px; right: 20px;
+    padding: 8px 15px; cursor: pointer; z-index: 100;
+    border-radius: 5px; border: none; background: #333; color: white;
+  }
+  .modal-content-custom {
+    background: transparent; box-shadow: none; border: none;
+  }
+</style>
+</head>
+<body>
+<button id="btn-mute">🔊 Som</button>
+<h1>Tabela Periódica Interativa</h1>
+
+
+<input type="text" id="busca" placeholder="Buscar elemento..." />
+
+
+<div class="tabela" id="tabela"></div>
+
+
+<div class="modal" id="modal">
+<div class="modal-content modal-content-custom">
+  <!-- O conteúdo do modal, como a animação, será inserido aqui pelo JavaScript -->
+</div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
